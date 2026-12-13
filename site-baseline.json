@@ -1,5 +1,5 @@
 {
-  "sha256": "95f71c98a176f122ea20aa5b572b70e53b6454f23611cc8f3ade34a174cbf500",
+  "sha256": "ce8083dd0ee956b9cc1daf2791f93be5df019c7aa5c18b42d1bfaa4a71726367",
   "files": [
     ".nojekyll",
     "assets/diagrams/workflow.svg",
@@ -14,15 +14,15 @@
     "update-and-gates.html"
   ],
   "digests": {
-    "index.html": "24df71650b527448381a6b057bf9b929c615b1cef4ec1b133aa7f879867fc070",
-    "quickstart.html": "b610b80538155b0ac8469d6323ab4f73f1af16f6fd9e18a22d3cdff6f0c5e7d7",
-    "components-and-authoring.html": "142d13c2820d585b52747b4c607cd7813f060e832f757b99d299f2b58f106256",
-    "update-and-gates.html": "4d6d8924065fb2ce953c4f34381ad9f7526ec731ad7a262162c770eb0a54f096",
-    "cli-and-config.html": "41256f1e58a4743a00e88e485f5c112a3f6575359540cbcb2f702afe47e40bd2",
+    "index.html": "9754e6e7a576bf155e8720f1aced662c88716e96c3c52246092f9d956c796911",
+    "quickstart.html": "cdac210d9b005df0e550ec243c04ca66e7a9e161580dd8dad90e6bea66bdfa62",
+    "components-and-authoring.html": "d1a0079574b553a2fd7e6740ec2fa1b8f55aab2fb2c2e1faf98d58d14128bfbe",
+    "update-and-gates.html": "59bc764805c1dd00cdbdf12a7c138e2a27a19946d492365d91a80ef6c04d3835",
+    "cli-and-config.html": "655fd3e7013846d5b0e756cab434595bf7ce6051013cbe2799a7970028fbfba4",
     "assets/theme.css": "614e7e1491ca37ddd7c2e5a3496aaf402587d41642c4f4e2687cd5fa8e6e19a8",
     "assets/site.js": "026dcf3ab0931d9deab4e0941fe86a385fbf54fd9f8531e7729792e4b8e83676",
     "assets/mark.svg": "90accb38dbfe1304720da596d25dca43dd7013983eefaebe4b79b19a60c70cd3",
-    "assets/search-index.json": "5583667dc462354013f35c58173b0d3d880991e9b11ddbe9f270a241d581a51f",
+    "assets/search-index.json": "cc61af8fa065f430e85183bf2564f9de9a95d573eab1613e5a2ab18e37604425",
     "assets/diagrams/workflow.svg": "bb3dc057702ec54f9bb4c90beb315f31f1418d2ad957d9eb3f25a88114c179e2",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
